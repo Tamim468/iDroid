@@ -29,7 +29,7 @@ Signed-off-by: Tamim468 <Tamim468@users.noreply.github.com>
  8 files changed, 25 insertions(+), 25 deletions(-)
 
 diff --git a/crates/metal2vulkan-runtime/README.md b/crates/metal2vulkan-runtime/README.md
-index 7b64e1cb9c037674444030fa92d8f45f079daa68..97ec5ec0e42f699a067d63694cd5148619f96490 100644
+index 9cbd2207ad651bba035c2b7a507cba3db1e5ccfe..53578e41af297ccc48b16b0304a40e24cefa6b40 100644
 --- a/crates/metal2vulkan-runtime/README.md
 +++ b/crates/metal2vulkan-runtime/README.md
 @@ -8418,7 +8418,6 @@ Presenting runs on the runtime's own device; nothing is exported or imported.
